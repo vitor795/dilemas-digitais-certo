@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Ilusionismo dos Cookies: Transparência Real Já</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>O que o banner de cookies esconde de você?</h1>
+    <p>Termos vagos como "melhorar sua experiência" mascaram o rastreamento ostensivo de dados.</p>
+  </header>
+
+  <main>
+    <section class="problem-grid">
+      <article class="card">
+        <h3>Falta de Detalhes</h3>
+        <p>A maioria dos avisos não especifica quais empresas parceiras receberão seu histórico de navegação nem por quanto tempo os dados ficam salvos.</p>
+      </article>
+
+      <article class="card">
+        <h3>Padrões Obscuros (Dark Patterns)</h3>
+        <p>O botão "Aceitar Todos" ganha destaque visual, enquanto as opções de recusa exigem dezenas de cliques em menus escondidos.</p>
+      </article>
+
+      <article class="card">
+        <h3>Consentimento Viciado</h3>
+        <p>Sem saber exatamente o que está sendo rastreado, o clique do usuário não é um consentimento livre e informado, violando diretrizes de privacidade.</p>
+      </article>
+    </section>
+
+    <section class="interactive-demo">
+      <h2>Simulação: Banner Vago vs. Transparência Real</h2>
+      <div id="banner-preview" class="cookie-box">
+        <p id="banner-text">Usamos cookies para personalizar anúncios e melhorar o site.</p>
+        <div class="actions">
+          <button id="toggle-info-btn">Revelar o que realmente acontece</button>
+        </div>
+        <div id="hidden-details" class="hidden">
+          <hr>
+          <h4>O que está oculto nesse aviso:</h4>
+          <ul>
+            <li><strong>Rastreamento de Terceiros:</strong> 42 redes de anúncios identificadas.</li>
+            <li><strong>Perfilamento:</strong> Localização, dispositivo e interesses mapeados.</li>
+            <li><strong>Retenção:</strong> Armazenamento permanente sem data de expiração clara.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
